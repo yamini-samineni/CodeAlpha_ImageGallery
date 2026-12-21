@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Image Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>My Image Gallery</h1>
+        <p>Explore the beauty of the world</p>
+    </header>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+
+        <!-- Category Buttons -->
+        <div class="filters">
+
+            <button class="filter-btn active" data-filter="all">
+                All
+            </button>
+
+            <button class="filter-btn" data-filter="nature">
+                Nature
+            </button>
+
+            <button class="filter-btn" data-filter="city">
+                City
+            </button>
+
+            <button class="filter-btn" data-filter="animals">
+                Animals
+            </button>
+
+        </div>
+
+        <!-- Image Gallery -->
+        <div class="gallery">
+
+            <div class="gallery-item" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600" alt="Beautiful mountain lake">
+                <h3>Mountain Lake</h3>
+            </div>
+
+            <div class="gallery-item" data-category="city">
+                <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=600" alt="City skyline">
+                <h3>City Skyline</h3>
+            </div>
+
+            <div class="gallery-item" data-category="animals">
+                <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=600" alt="Cute dog">
+                <h3>Cute Dog</h3>
+            </div>
+
+            <div class="gallery-item" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600" alt="Green forest">
+                <h3>Green Forest</h3>
+            </div>
+
+            <div class="gallery-item" data-category="city">
+                <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=600" alt="Modern architecture">
+                <h3>Architecture</h3>
+            </div>
+
+            <div class="gallery-item" data-category="animals">
+                <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=600" alt="Golden retriever">
+                <h3>Golden Retriever</h3>
+            </div>
+
+            <div class="gallery-item" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600" alt="Beautiful landscape">
+                <h3>Landscape</h3>
+            </div>
+
+            <div class="gallery-item" data-category="city">
+                <img src="https://images.unsplash.com/photo-1514565131-fce0801e5785?w=600" alt="City at night">
+                <h3>Night City</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+
+        <button class="close-btn" id="closeBtn">&times;</button>
+
+        <button class="nav-btn prev-btn" id="prevBtn">&#10094;</button>
+
+        <div class="lightbox-content">
+            <img id="lightboxImage" src="" alt="">
+            <p id="imageCaption"></p>
+        </div>
+
+        <button class="nav-btn next-btn" id="nextBtn">&#10095;</button>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 My Image Gallery | CodeAlpha Internship</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
